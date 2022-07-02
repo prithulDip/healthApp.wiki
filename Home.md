@@ -34,7 +34,7 @@
                 'RED' Indicates CRITICAL condition.
             </li>
             <li>
-                'GREED' Indicates GOOD condition.
+                'GREEN' Indicates GOOD condition.
             </li>
             <li>
                 User can delete an entry if he/she wants.
