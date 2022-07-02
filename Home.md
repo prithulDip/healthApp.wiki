@@ -6,7 +6,7 @@
                 <td><img src="https://user-images.githubusercontent.com/67496709/177005976-40df764d-94f3-44f3-b6aa-7e13fd24995b.jpg" width="350"> </td>              
             </tr>
             <tr>
-                <td><h4>MD.Ruhan Islam</h4></td>
+                <td><h4>Mohammad Ruhan Islam</h4></td>
                 <td><h4>Prithul Biswas Dip</h4></td>               
             </tr>
   </table>
@@ -24,9 +24,11 @@
  <ul>
             <h3>Features</h3>
             <hr>
-            <li>Different user can Login and Signup </li>
+            <li>Different user can Login and Signup 
+</li>
             <li>Easy to use.</li>
-            <li>Records date and time automatically.</li>
+            <li>Records date and time automatically.
+</li>
             <li>
                 Indicates user's health condition.
             </li>
