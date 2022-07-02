@@ -14,7 +14,7 @@
        
  <h3>Project Description</h3>
       
-  <hr>
+ <hr>
       
   <p>This application helps it's user to keep track of his blood pressure and heart bit rate.<br>
         Moreover, if the user's health is not in good condition the app show red sign.
