@@ -6,8 +6,18 @@
                 <td><img src="https://user-images.githubusercontent.com/67496709/177005976-40df764d-94f3-44f3-b6aa-7e13fd24995b.jpg" width="350"> </td>              
             </tr>
             <tr>
-                <td><h4>Mohammad Ruhan Islam</h4></td>
-                <td><h4>Prithul Biswas Dip</h4></td>               
+                <td><h4>Mohammad Ruhan Islam</h4><hr>
+
+Mobile: 8801749 501010
+<br>
+Email: ruhan.9mri@gmail.com
+</td>
+                <td><h4>Prithul Biswas Dip</h4><hr>
+
+Mobile: 8801794 454867
+<br>
+Email: prithuldip@gmail.com
+</td>               
             </tr>
   </table>
 
